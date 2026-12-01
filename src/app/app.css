@@ -1,23 +1,38 @@
+
+/* ========================================
+   NAVIGATION BAR
+======================================== */
+
 .topnav {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 8px 24px;
-  padding: 12px 32px;
-  background: #7a1f3d;
+  padding: 14px 32px;
+  background: var(--primary-dark);
+  border-bottom: 3px solid var(--accent);
+  box-shadow: 0 3px 10px rgba(36, 55, 70, 0.12);
 }
 
+/* Brand */
 .brand {
   color: #ffffff;
   font-size: 1.2rem;
-  font-weight: bold;
+  font-weight: 700;
   text-decoration: none;
+  letter-spacing: 0.3px;
 }
 
+.brand:hover {
+  color: #f3d6bd;
+}
+
+/* Navigation Links */
 .topnav ul {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
   margin: 0;
   padding: 0;
@@ -26,25 +41,43 @@
 
 .topnav ul a {
   display: block;
-  padding: 6px 14px;
-  border-radius: 6px;
-  color: #f2e8ec;
+  padding: 8px 15px;
+  border-radius: 7px;
+  color: #e5eeeb;
+  font-size: 0.9rem;
   text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
 }
 
+/* Hover */
 .topnav ul a:hover {
   background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
 }
 
-/* Added by routerLinkActive when the link matches the current URL. */
+/* Active Link */
 .topnav ul a.active {
-  background: #ffffff;
-  color: #7a1f3d;
-  font-weight: bold;
+  background: var(--background);
+  color: var(--primary-dark);
+  font-weight: 700;
+  box-shadow: inset 0 -3px 0 var(--accent);
 }
+
+/* ========================================
+   RESPONSIVE NAVIGATION
+======================================== */
 
 @media (max-width: 600px) {
   .topnav {
     padding: 12px 18px;
+  }
+
+  .topnav ul {
+    gap: 4px;
+  }
+
+  .topnav ul a {
+    padding: 7px 11px;
+    font-size: 0.85rem;
   }
 }

@@ -1,5 +1,5 @@
 
-import { Component } from '@angular/core';
+import { Component, Input } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Proficiency } from '../proficiency';
 
@@ -14,8 +14,8 @@ export class Directives {
   // @if
   showProjects = true;
 
-  // @for
-  projects = [
+  // @for - Default project data
+  @Input() projects: { name: string; tech: string }[] = [
     {
       name: 'Digify - Digital Advertising Hub',
       tech: 'React, Vite, Node.js, Express.js'
@@ -25,24 +25,24 @@ export class Directives {
       tech: 'MongoDB, Express.js, Vue.js, Node.js'
     },
     {
-      name: 'PaddleMatch - Web Application',
-      tech: 'React, Vite, JavaScript, CSS'
+      name: 'Dineamics - Restaurant Management System',
+      tech: 'MongoDB Atlas, Node.js, Express.js, Mongoose'
     }
   ];
 
   // @switch
   selectedLevel = 'All';
 
-  // Proficiencies (matching home.ts)
+  // Proficiencies
   proficiencies: Proficiency[] = [
     { tool: 'Visual Studio Code', level: 'Advanced' },
     { tool: 'Git and GitHub', level: 'Intermediate' },
     { tool: 'HTML and CSS', level: 'Intermediate' },
     { tool: 'JavaScript', level: 'Intermediate' },
+    { tool: 'MongoDB', level: 'Intermediate' },
+    { tool: 'Figma', level: 'Intermediate' },
     { tool: 'TypeScript', level: 'Beginner' },
-    { tool: 'Angular', level: 'Beginner' },
-    { tool: 'MongoDB', level: 'Beginner' },
-    { tool: 'Figma', level: 'Beginner' }
+    { tool: 'Angular', level: 'Beginner' }
   ];
 
   toggleProjects() {

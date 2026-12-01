@@ -45,6 +45,22 @@ export class Home {
     'Node.js'
   ];
 
+  // Projects
+projects = [
+  {
+    name: 'Digify - Digital Advertising Hub',
+    tech: 'React, Vite, Node.js, Express.js'
+  },
+  {
+    name: 'Hain Na - Restaurant Menu, Ordering, and Reservation Web Application',
+    tech: 'MongoDB, Express.js, Vue.js, Node.js'
+  },
+  {
+    name: 'Dineamics - Restaurant Management System',
+    tech: 'MongoDB Atlas, Node.js, Express.js, Mongoose'
+  }
+];
+
   // Interests
   interests = [
     'Web Development',
@@ -54,17 +70,19 @@ export class Home {
     'Learning New Technologies'
   ];
 
-  // Proficiencies
-  proficiencies: Proficiency[] = [
+
+// Proficiencies
+proficiencies: Proficiency[] = [
     { tool: 'Visual Studio Code', level: 'Advanced' },
     { tool: 'Git and GitHub', level: 'Intermediate' },
     { tool: 'HTML and CSS', level: 'Intermediate' },
     { tool: 'JavaScript', level: 'Intermediate' },
+    { tool: 'MongoDB', level: 'Intermediate' },
+    { tool: 'Figma', level: 'Intermediate' },
     { tool: 'TypeScript', level: 'Beginner' },
-    { tool: 'Angular', level: 'Beginner' },
-    { tool: 'MongoDB', level: 'Beginner' },
-    { tool: 'Figma', level: 'Beginner' }
-  ];
+    { tool: 'Angular', level: 'Beginner' }
+];
+
 
   // Interaction
   message = 'Click any skill above to select it.';

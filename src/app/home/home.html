@@ -10,7 +10,7 @@
 
   <!-- Education -->
   <section class="education">
-    <h2>Education</h2>
+    <h2 class="section-title">Education</h2>
 
     @for (item of education; track item.school) {
       <div class="education-item">
@@ -22,32 +22,34 @@
     }
   </section>
 
-  <!-- Profile Card -->
+  <!-- About Me -->
   <app-profile-card />
 
-  <!-- Skills -->
+  <!-- Key Skills -->
   <app-skills
     [skills]="skills"
     (skillSelected)="onSkillSelected($event)" />
 
-  <!-- Projects -->
-  <app-directives />
+  <!-- Angular Interaction -->
+  <section class="interaction">
+    <h2 class="section-title">Angular Interaction</h2>
+    <p>{{ message }}</p>
+  </section>
+
+  <!-- Projects and Directives -->
+  <section class="directives-section">
+    <app-directives [projects]="projects" />
+  </section>
 
   <!-- Interests -->
   <section class="interests">
-    <h2>Interests</h2>
+    <h2 class="section-title">Interests</h2>
 
     <ul>
       @for (interest of interests; track interest) {
         <li>{{ interest }}</li>
       }
     </ul>
-  </section>
-
-  <!-- Angular Interaction -->
-  <section class="interaction">
-    <h2 class="section-title">Angular Interaction</h2>
-    <p>{{ message }}</p>
   </section>
 
   <!-- Footer -->

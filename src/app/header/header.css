@@ -1,16 +1,39 @@
+
 /* ========================================
    PERSONAL INTRODUCTION
 ======================================== */
 
 .intro {
+  position: relative;
   margin-bottom: 34px;
-  padding: 36px 24px;
+  padding: 38px 24px;
   border: 1px solid var(--border);
   border-radius: 14px;
-  background: linear-gradient(135deg, #ffffff, #edf4f9);
+  background: linear-gradient(
+    135deg,
+    #FFFFFF 0%,
+    #F5F8F4 55%,
+    #E7F0ED 100%
+  );
   text-align: center;
+  box-shadow: var(--shadow);
+  overflow: hidden;
 }
 
+/* Warm accent line */
+.intro::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 70px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 4px 4px 0 0;
+  transform: translateX(-50%);
+}
+
+/* Name */
 .intro h1 {
   margin: 0 0 12px;
   color: var(--primary-dark);
@@ -19,6 +42,7 @@
   letter-spacing: -0.8px;
 }
 
+/* Contact Information */
 .intro p {
   margin: 0;
   color: var(--muted);
@@ -26,6 +50,7 @@
   overflow-wrap: anywhere;
 }
 
+/* Email Link */
 .intro a {
   color: var(--primary);
   font-weight: 600;
@@ -34,13 +59,17 @@
 }
 
 .intro a:hover {
-  color: var(--primary-dark);
+  color: var(--accent);
   text-decoration: underline;
 }
 
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
 @media (max-width: 600px) {
   .intro {
-    padding: 27px 16px;
+    padding: 29px 16px;
     margin-bottom: 28px;
   }
 

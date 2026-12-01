@@ -1,13 +1,20 @@
+
 /* ========================================
    PROFILE CARD
 ======================================== */
 
 .profile-card {
+  position: relative;
   margin: 28px 0;
-  padding: 23px 25px;
+  padding: 25px 27px;
   border: 1px solid var(--border);
+  border-left: 4px solid var(--primary);
   border-radius: 12px;
-  background: var(--surface);
+  background: linear-gradient(
+    135deg,
+    var(--surface) 0%,
+    var(--surface-soft) 100%
+  );
   box-shadow: var(--shadow);
   transition: box-shadow 0.25s ease, transform 0.25s ease;
 }
@@ -17,13 +24,15 @@
   transform: translateY(-2px);
 }
 
+/* Heading */
 .profile-card h2 {
   margin: 0 0 12px;
-  color: var(--primary);
+  color: var(--primary-dark);
   font-size: 1.2rem;
   font-weight: 700;
 }
 
+/* Description */
 .profile-card p {
   margin-bottom: 16px;
   color: var(--text);
@@ -31,18 +40,22 @@
   line-height: 1.8;
 }
 
-/* Technology tag */
+/* Technology Tag */
 .profile-card .tag {
   display: inline-block;
   margin: 3px 0 0;
   padding: 5px 12px;
-  border: 1px solid #d5e5f1;
+  border: 1px solid #E8C9AE;
   border-radius: 20px;
-  background: var(--primary-light);
-  color: var(--primary);
+  background: var(--accent-light);
+  color: #89542F;
   font-size: 0.8rem;
   font-weight: 600;
 }
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
 
 @media (max-width: 600px) {
   .profile-card {

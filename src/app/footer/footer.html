@@ -1,6 +1,8 @@
+
 <footer>
   <section>
     <h2 class="section-title">Technical Proficiencies</h2>
+
     <table>
       <thead>
         <tr>
@@ -8,17 +10,28 @@
           <th>Level</th>
         </tr>
       </thead>
+
       <tbody>
         @for (item of proficiencies(); track item.tool) {
           <tr>
             <td>{{ item.tool }}</td>
-            <td><span class="level">{{ item.level }}</span></td>
+            <td>
+              <span
+                class="level"
+                [class.beginner]="item.level === 'Beginner'"
+                [class.intermediate]="item.level === 'Intermediate'"
+                [class.advanced]="item.level === 'Advanced'"
+              >
+                {{ item.level }}
+              </span>
+            </td>
           </tr>
         }
       </tbody>
     </table>
   </section>
 
-  <p class="copyright">&copy; {{ year }} {{ fullName() }}. Built with Angular.</p>
+  <p class="copyright">
+    &copy; {{ year }} {{ fullName() }}. Built with Angular.
+  </p>
 </footer>
-

@@ -1,3 +1,4 @@
+
 /* ========================================
    TECHNICAL PROFICIENCIES TABLE
 ======================================== */
@@ -41,18 +42,40 @@ tbody tr:hover {
   background: #f8fafc;
 }
 
-/* Proficiency badge */
+/* ========================================
+   PROFICIENCY BADGES
+======================================== */
+
 .level {
   display: inline-block;
   padding: 4px 11px;
   border-radius: 20px;
-  background: var(--primary-light);
-  color: var(--primary);
   font-size: 0.8rem;
   font-weight: 600;
 }
 
-/* Copyright */
+/* Beginner - Orange */
+.level.beginner {
+  background: #fff1dc;
+  color: #996018;
+}
+
+/* Intermediate - Blue */
+.level.intermediate {
+  background: #e5effa;
+  color: #285b8e;
+}
+
+/* Advanced - Green */
+.level.advanced {
+  background: #e4f4e9;
+  color: #247443;
+}
+
+/* ========================================
+   COPYRIGHT
+======================================== */
+
 .copyright {
   margin-top: 32px;
   padding-top: 17px;
@@ -61,6 +84,10 @@ tbody tr:hover {
   font-size: 0.85rem;
   text-align: center;
 }
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
 
 @media (max-width: 600px) {
   th,
